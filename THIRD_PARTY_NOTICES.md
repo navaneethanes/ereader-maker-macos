@@ -11,7 +11,7 @@ E-reader Maker's original code is AGPL-3.0-only. This inventory covers the pinne
 | Beautiful Soup | 4.15.0 | MIT | https://www.crummy.com/software/BeautifulSoup/ |
 | defusedxml | 0.7.1 | PSF license | https://github.com/tiran/defusedxml |
 | Cobble | 0.1.4 | BSD-2-Clause per upstream README | https://github.com/mwilliamson/python-cobble |
-| Soup Sieve | 2.10 | MIT | https://github.com/facelessuser/soupsieve |
+| Soup Sieve | 4.1.6 | MIT | https://github.com/facelessuser/soupsieve |
 | typing_extensions | 4.16.0 | PSF-2.0 | https://github.com/python/typing_extensions |
 
 The PyMuPDF wheel's COPYING file is a short dual-license declaration. The complete AGPL v3 text is supplied in the root LICENSE; upstream license/copyright details: https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright. Artifex retains its rights. E-reader Maker uses the AGPL option and does not grant an Artifex commercial license.

@@ -6,8 +6,6 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
-  schedule:
-    - cron: '21 7 * * 1'
 
 permissions:
   contents: read
@@ -25,9 +23,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: macos-14
+          - os: macos-15
             python: '3.11'
-          - os: macos-14
+          - os: macos-15
             python: '3.14'
           - os: macos-15-intel
             python: '3.12'
